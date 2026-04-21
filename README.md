@@ -1,16 +1,50 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Miguel!
 
-<!--
-**MiguelBAraujo/MiguelBAraujo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Trabalho com **TI em Infraestrutura**
+🚀 Atualmente aprendendo **Terraform**
+☁️ Conhecimento em **AWS (Cloud Computing)**
+📚 Sempre evoluindo na área de tecnologia
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Sou apaixonado por tecnologia, infraestrutura e cloud.
+Tenho experiência com projetos práticos em desenvolvimento web e estou focado em evoluir para **Infraestrutura como Código (IaC)** e automação.
+
+---
+
+### 🖥️ Outros conhecimentos
+
+* Infraestrutura de redes
+* Suporte e manutenção de sistemas
+* Ambientes corporativos
+
+---
+
+## 📚 Projetos
+
+🔹 Projetos com **HTML, CSS e JavaScript**
+🔹 Layouts responsivos
+🔹 Estruturação de interfaces web
+
+---
+
+## 🎯 Foco atual
+
+* 📌 Terraform (Infraestrutura como Código)
+* ☁️ AWS (Cloud)
+* ⚙️ Automação de infraestrutura
+* 🚀 Evolução profissional em DevOps / Cloud
+
+---
+
+## 📫 Contato
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/miguel-barbosa-60aa3a331/" target="_blank">
+    <img src="https://img.shields.io/badge/-Conecte%20comigo%20no%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
